@@ -1,4 +1,4 @@
-Ein Sendeimpuls (Modulation aktiv) ist zwischen 480 und 600us lang gefolgt von einer Pause (Modulation ausgeschaltet)
+    Ein Sendeimpuls (Modulation aktiv) ist zwischen 480 und 600us lang gefolgt von einer Pause (Modulation ausgeschaltet)
     Eine Puls Pause Folge entspricht einem Bit oder Sync Impuls
     die Länge der Pause ist hier definiert zu:
     2070us 0
