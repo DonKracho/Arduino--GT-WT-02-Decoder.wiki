@@ -1,6 +1,6 @@
-    Ein Sendeimpuls (Modulation aktiv) ist zwischen 480 und 600us lang gefolgt von einer Pause (Modulation ausgeschaltet)
-    Eine Puls Pause Folge entspricht einem Bit oder Sync Impuls
-    die Länge der Pause ist hier definiert zu:
+    Ein Sendeimpuls (Modulation aktiv) ist zwischen 480 und 600us lang gefolgt von einer Pause
+    (Modulation ausgeschaltet) Eine Puls Pause Folge entspricht einem Bit oder Sync Impuls.
+    Die Länge der Pause ist hier definiert zu:
     2070us 0
     4140us 1
     9060us Start/End
@@ -10,11 +10,13 @@
        _
     1 | |_ _ _ _ _ _  4730 us     ca. 2/14 * 300us
        _                                 _       _
-    S | |_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _| |_ _ _| |_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Beginn der Übertragung
+    S | |_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _| |_ _ _| |_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+    Beginn der Übertragung
     
     Protokoll: 37 Bit pro Daten Paket
-    Zwischen den Datenpaketen ist ein Sync Impuls und wird insgesamt 6 mal wiederholt
-    Der Anfang der ersten Übertragung kann stark gestört sein bis die AGC des Empfägers (Pendel-Audion) eingeregelt ist.
+    Zwischen den Datenpaketen ist ein Sync Impuls und wird insgesamt 6 mal wiederholt.
+    Der Anfang der ersten Übertragung kann stark gestört sein bis die AGC des Empfängers
+    (Pendel-Audion) eingeregelt ist.
     
     Beispiel LOG 6 aufeinander folgender 6 Datenpakete mit Programm RTL_433:
     
